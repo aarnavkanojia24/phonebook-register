@@ -4,7 +4,7 @@ Menu-driven C++ contact manager demonstrating **Linear Search**, **Merge Sort**,
 
 ## Features
 - **CRUD operations:** Add, display, search, update, and delete contacts (name, phone, email).
-- **Algorithms:** Linear Search ($O(n)$ worst-case), Merge Sort ($O(n \log n)$), and Binary Search ($O(\log n)$ on sorted data).
+- - **Algorithms:** Linear Search (`O(n)` worst-case), Merge Sort (`O(n log n)`), and Binary Search (`O(log n)` on sorted data).
 - **Persistence:** Loads and saves records via `contacts.txt` in the C++ workflow.
 - **Optional Web UI:** Separate browser prototype with search, sorting, favorites, and `localStorage`.
 
